@@ -1,0 +1,1259 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-06T08:32:22.842Z",
+  "regions": {
+    "india": "India (BCAS / CISF)",
+    "international": "International (IATA / TSA)"
+  },
+  "items": [
+    {
+      "id": "power-bank",
+      "name": "Power Bank / Portable Charger",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "powerbank",
+        "portable battery",
+        "external charger",
+        "100 Wh",
+        "160 Wh"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "Cabin only. Up to 100 Wh is generally permitted; 100–160 Wh needs prior airline approval (normally up to two spares); above 160 Wh is prohibited. Protect terminals and do not use or charge it onboard when the airline forbids charging."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "Spare power banks belong in cabin baggage only. Up to 100 Wh is generally allowed; 100–160 Wh requires airline approval; above 160 Wh is forbidden. Terminals must be protected against short circuit."
+        }
+      }
+    },
+    {
+      "id": "spare-lithium-ion-batteries",
+      "name": "Spare Lithium-Ion Batteries",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "loose batteries",
+        "18650 cells",
+        "camera battery",
+        "replacement battery",
+        "lithium cells"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "Carry loose lithium-ion batteries in the cabin only, with terminals taped or individually protected. Watt-hour limits follow the power-bank rule: up to 100 Wh generally allowed, 100–160 Wh with airline approval, above 160 Wh prohibited."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "Spare lithium-ion batteries are cabin-only and never permitted as loose batteries in checked bags. Protect every terminal; airline approval and quantity limits apply above 100 Wh, while cells above 160 Wh are prohibited."
+        }
+      }
+    },
+    {
+      "id": "laptop-tablet",
+      "name": "Laptop / Tablet",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "notebook computer",
+        "macbook",
+        "ipad",
+        "computer",
+        "installed lithium battery"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Allowed in the cabin and normally in check-in with the installed battery. Checked devices must be fully switched off and protected from damage and accidental activation; carrying valuable electronics in the cabin is safer."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Cabin carriage is allowed. A checked laptop or tablet must be completely off, protected, and contain only an installed battery within lithium limits. Remove it at screening when requested."
+        }
+      }
+    },
+    {
+      "id": "e-cigarette-vape",
+      "name": "E-Cigarette / Vape",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "electronic cigarette",
+        "vaping device",
+        "vape pen",
+        "e hookah",
+        "lighter vape"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Prohibited in both bags in India. PECA 2019 bans the production, sale, transport, distribution, storage and advertisement of e-cigarettes; do not pack a vape for an Indian journey."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "TSA permits vaping devices in the cabin or on your person, never in checked baggage because of the battery fire risk. Prevent activation; using and charging onboard is prohibited. Destination import laws can still ban possession."
+        }
+      }
+    },
+    {
+      "id": "camera-drone",
+      "name": "Camera Drone / Quadcopter",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "UAV",
+        "DJI",
+        "remote controlled aircraft",
+        "drone battery"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "The airframe may travel in either bag subject to airline, size and security approval. Remove spare lithium batteries and carry them protected in the cabin. DGCA registration, import and local flying permissions are separate requirements."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Check airline and destination drone rules before travel. Protect the airframe in either bag; installed batteries must meet watt-hour limits and spare batteries go in the cabin. Registration or remote-ID rules apply when flying."
+        }
+      }
+    },
+    {
+      "id": "smart-luggage-non-removable-battery",
+      "name": "Smart Luggage — Non-Removable Battery",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "GPS suitcase",
+        "battery suitcase",
+        "smart bag",
+        "motorized luggage"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "A smart bag with a non-removable lithium battery is not accepted in cabin or check-in. Choose a model whose battery can be removed; the removed battery must travel in the cabin."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Smart luggage is accepted only when its lithium battery can be removed. Non-removable battery bags are forbidden; for check-in, remove the battery first and carry it in the cabin."
+        }
+      }
+    },
+    {
+      "id": "hair-straightener-curler",
+      "name": "Hair Straightener / Curler",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "flat iron",
+        "curling iron",
+        "styling rod",
+        "cordless straightener",
+        "gas curler"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "An ordinary corded electric model is generally allowed in either bag. Cordless lithium-battery or butane/gas-powered models need airline-specific review; spare gas cartridges and loose batteries are not allowed in check-in."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Corded electric stylers are generally allowed in either bag. TSA treats a gas-powered cordless curler with a safety cover as cabin-only; spare cartridges are forbidden. Battery models remain subject to lithium rules."
+        }
+      }
+    },
+    {
+      "id": "electric-trimmer-shaver",
+      "name": "Electric Trimmer / Shaver",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "beard trimmer",
+        "electric razor",
+        "groomer",
+        "trimmer razor",
+        "hair clipper"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Electric trimmers and shavers with fixed guards are allowed in both bags. Switch them off, prevent accidental activation and protect any exposed cutting head. Separate loose blades follow sharp-object rules."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Allowed in cabin and check-in. Secure the power switch and cutting head; installed batteries follow normal device rules, while spare lithium batteries must stay in the cabin."
+        }
+      }
+    },
+    {
+      "id": "digital-camera-accessories",
+      "name": "Digital Camera & Accessories",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "DSLR",
+        "mirrorless camera",
+        "action camera",
+        "GoPro",
+        "lens"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Cameras and lenses are allowed in the cabin. Check-in is conditional on secure padding, complete power-off and compliant installed batteries; loose camera batteries belong in the cabin."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Allowed in the cabin and usually in check-in when well protected and switched off. Spare lithium batteries and power banks must be removed for cabin carriage. Film may need a hand inspection."
+        }
+      }
+    },
+    {
+      "id": "bluetooth-earbuds-headphones",
+      "name": "Bluetooth Earbuds / Headphones",
+      "category": "Electronics & Batteries",
+      "aliases": [
+        "AirPods",
+        "wireless headset",
+        "earphones",
+        "charging case"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Allowed in the cabin and generally in check-in with installed batteries, fully off and protected from activation. The charging case is treated as a battery device; carry valuable electronics in the cabin where possible."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "conditional",
+          "note": "Wireless earbuds and headphones may travel in either bag subject to installed-battery rules. Prevent activation in checked bags. Any separate power-bank function or spare battery must remain in the cabin."
+        }
+      }
+    },
+    {
+      "id": "dry-coconut-copra",
+      "name": "Dry Coconut / Copra",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "dried coconut",
+        "khopra",
+        "copra ball",
+        "dry coconut religious"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Prohibited in both cabin and check-in baggage on Indian flights because dried coconut/copra is highly flammable. Fresh coconut is a different item and remains subject to leakage and security screening."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "TSA generally permits dried coconut as a solid food in either bag, but powders, oils and destination agricultural restrictions can change the result. Pack it securely and declare food where required."
+        }
+      }
+    },
+    {
+      "id": "liquids-gels-aerosols",
+      "name": "Liquids / Gels / Aerosols",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "LAGs",
+        "100 ml",
+        "3.4 oz",
+        "shampoo",
+        "toothpaste",
+        "perfume liquids"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Cabin containers must hold no more than 100 ml each and fit together in one transparent, resealable bag (normally up to 1 litre). Larger containers belong in check-in even when partly full. Medical and infant exemptions are assessed separately."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "The cabin 3-1-1 rule uses containers of 3.4 oz / 100 ml or less in one quart-size bag. Larger liquid, gel and aerosol containers may be checked. EU and other airports use the equivalent 100 ml cabin limit."
+        }
+      }
+    },
+    {
+      "id": "perfume-deodorant",
+      "name": "Perfume / Deodorant",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "cologne",
+        "body spray",
+        "attar",
+        "fragrance",
+        "perfume liquids"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "In the cabin, each bottle or aerosol must be 100 ml or less and fit the liquids bag. Larger sealed products may be checked within toiletry quantity limits; protect aerosol nozzles and prevent leakage."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Cabin bottles must be 100 ml / 3.4 oz or smaller. Checked perfumes and non-medicinal aerosols are limited by dangerous-goods toiletry allowances, generally 2 kg / 2 L total and 0.5 kg / 0.5 L per article."
+        }
+      }
+    },
+    {
+      "id": "ghee-oil-pickles",
+      "name": "Ghee / Cooking Oil / Pickles",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "desi ghee",
+        "edible oil",
+        "achaar",
+        "pickle jar",
+        "ghee pickles"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "More than 100 ml is not allowed in the cabin; small containers must fit the liquids bag. For check-in, use a sealed inner container, leakproof outer packing and absorbent material. Airline weight and destination food rules apply."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Ghee, oils and pickles are treated as liquids or gels. Cabin containers over 100 ml / 3.4 oz are prohibited; checked jars should be sealed and leakproof. Commercially sealed packaging is preferable for customs inspection."
+        }
+      }
+    },
+    {
+      "id": "dry-spices-masala-chilli-powder",
+      "name": "Dry Spices / Masala / Chilli Powder",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "masala powder",
+        "haldi",
+        "turmeric",
+        "mirchi",
+        "seasoning",
+        "spice powder"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Sealed packets are allowed in check-in. Cabin carriage is restricted and finely divided or strongly irritating powders can be refused by CISF; use original sealed packaging and expect additional screening."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Solid spices are generally allowed, but powder-like substances over 350 ml / 12 oz may require secondary screening on US-bound flights and can be directed to check-in. Destination biosecurity rules apply."
+        }
+      }
+    },
+    {
+      "id": "baby-food-formula-breast-milk",
+      "name": "Baby Food / Formula / Breast Milk",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "infant milk",
+        "baby formula",
+        "expressed milk",
+        "toddler food",
+        "child nutrition"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Reasonable quantities for the journey are exempt from the standard 100 ml cabin limit when travelling with an infant or as permitted for expressed milk. Declare containers for separate screening; ice packs must support the exemption."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Formula, breast milk, toddler drinks and baby food are medically necessary liquids in reasonable quantities and are exempt from 3-1-1. Remove them for screening; testing or additional inspection may be requested."
+        }
+      }
+    },
+    {
+      "id": "duty-free-steb-lags",
+      "name": "Duty-Free Liquids in STEB Bag",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "security tamper evident bag",
+        "duty free alcohol",
+        "duty free perfume",
+        "airport liquids",
+        "sealed receipt"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Liquids bought airside may exceed 100 ml only while sealed in the approved Security Tamper-Evident Bag with a readable receipt and valid for the same day. Connecting airports may rescreen or refuse them; otherwise place them in check-in before security."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "STEB-packed duty-free liquids with proof of recent purchase are accepted for international connections under ICAO rules. Do not open the bag; a transfer country or airline can impose different screening requirements."
+        }
+      }
+    },
+    {
+      "id": "alcohol-24-70-percent",
+      "name": "Alcohol (24%–70% ABV)",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "whisky",
+        "vodka",
+        "rum",
+        "wine spirits",
+        "alcoholic beverages",
+        "5 litre"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Cabin bottles must comply with the 100 ml liquids rule unless bought as sealed duty free. In check-in, alcoholic drinks above 24% and up to 70% ABV are limited to 5 litres per passenger in unopened retail packaging; airline and customs limits also apply."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "For beverages above 24% and not over 70% alcohol, IATA permits up to 5 litres per passenger in checked retail packaging. Cabin carriage follows 100 ml or STEB rules. Drinks at or below 24% are not subject to this 5 litre dangerous-goods cap."
+        }
+      }
+    },
+    {
+      "id": "alcohol-over-70-percent",
+      "name": "Alcohol Above 70% ABV",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "140 proof alcohol",
+        "overproof spirit",
+        "high strength liquor",
+        "grain alcohol"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Alcoholic beverages containing more than 70% alcohol by volume are prohibited in both cabin and checked baggage. Do not substitute another container or split the liquid into smaller bottles."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Beverages above 70% ABV (over 140 proof) are forbidden in both bags under international dangerous-goods rules, regardless of container size or retail packaging."
+        }
+      }
+    },
+    {
+      "id": "protein-powder-supplements",
+      "name": "Protein Powder / Supplements",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "whey",
+        "creatine",
+        "nutrition powder",
+        "health supplement",
+        "meal replacement"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Sealed dry powders and supplements are generally allowed in both bags. Keep original labels where possible and expect additional inspection of loose or unidentifiable powder. Liquid supplements follow the 100 ml rule."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Allowed in both bags, but powder-like substances over 350 ml / 12 oz can receive extra screening and may be refused in the cabin on US-bound itineraries. Non-essential large powders are best packed in check-in."
+        }
+      }
+    },
+    {
+      "id": "fresh-fruits-vegetables",
+      "name": "Fresh Fruits / Vegetables",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "fruit",
+        "vegetables",
+        "fresh coconut",
+        "bananas",
+        "agriculture"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Solid fresh food is generally allowed on domestic sectors when properly packed and leak-free. International arrival, plant-health and customs restrictions can prohibit it; consume or declare it before arrival."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "TSA generally permits solid fruit and vegetables, but the destination and sometimes the departure state or country apply agricultural quarantine rules. International and island routes often require declaration or prohibit fresh produce."
+        }
+      }
+    },
+    {
+      "id": "dry-snacks-sweets-chocolate",
+      "name": "Dry Snacks / Sweets / Chocolate",
+      "category": "Food, Liquids & Spices",
+      "aliases": [
+        "biscuits",
+        "chips",
+        "mithai",
+        "dry sweets",
+        "solid food"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Dry, solid snacks are generally allowed in both bags when sealed and not leaking. Liquid sweets, syrups and spreads follow the 100 ml cabin rule. Declare food on international arrival when required."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Solid food, including chocolate and dry sweets, is generally permitted in either bag. Liquid or gel fillings and spreads can trigger the liquids rule; customs and agricultural restrictions still apply."
+        }
+      }
+    },
+    {
+      "id": "cello-packing-masking-duct-tape",
+      "name": "Cello / Packing / Masking / Duct Tape",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "adhesive tape",
+        "tape roll",
+        "brown tape",
+        "sello tape",
+        "measuring cello tape"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "CISF commonly refuses rolls of adhesive tape in cabin baggage because they can be used for restraint. Pack cello, packing, masking and duct tape in check-in; the final decision remains with airport security."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Ordinary adhesive tape rolls are generally allowed by TSA in either bag. Strongly flammable adhesive liquids or industrial products are different and must follow chemical dangerous-goods rules."
+        }
+      }
+    },
+    {
+      "id": "measuring-tape",
+      "name": "Measuring Tape",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "tape measure",
+        "tailor tape",
+        "steel measuring tape",
+        "measuring cello tape"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Measuring tape, especially a metal retractable tape measure, is refused in cabin baggage under CISF practice and should be packed in check-in. Keep sharp metal edges protected."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "TSA generally allows small tape measures in either bag; tools longer than 7 inches should be checked. Wrap or retract a metal tape to protect baggage handlers and security staff."
+        }
+      }
+    },
+    {
+      "id": "screwdrivers-wrenches-pliers",
+      "name": "Screwdrivers / Wrenches / Pliers",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "hand tools",
+        "spanner",
+        "tool kit",
+        "allen key",
+        "driver set"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Screwdrivers, wrenches, pliers and similar hand tools are check-in only at Indian security screening. Pack them together with sharp edges covered and comply with any airline weight limit."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "TSA permits tools 7 inches or shorter in the cabin when no sharp prohibited component is present; longer tools belong in check-in. Power tools and batteries have additional restrictions."
+        }
+      }
+    },
+    {
+      "id": "swiss-army-pocket-knife",
+      "name": "Swiss Army Knife / Pocket Knife",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "penknife",
+        "multitool knife",
+        "blade knife",
+        "camping knife"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Any knife or multi-tool containing a blade is prohibited in the cabin, regardless of blade length. Sheath it and place it in checked baggage; local possession laws also apply."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Knives, including small Swiss Army and pocket knives, are check-in only. Wrap sharp edges securely. A bladeless multi-tool can be assessed separately under the small-tools rule."
+        }
+      }
+    },
+    {
+      "id": "cricket-bat",
+      "name": "Cricket Bat",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "sports bat",
+        "baseball bat",
+        "bat",
+        "cricket equipment"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Cricket bats and similar bats are prohibited in the cabin because they can be used as blunt weapons. Transport them in a protective sports bag as checked baggage."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Sports bats are check-in only under TSA and typical international security rules. Use a padded cover and confirm oversized-sports-equipment charges with the airline."
+        }
+      }
+    },
+    {
+      "id": "badminton-racket",
+      "name": "Badminton Racket",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "tennis racket",
+        "squash racket",
+        "racquet",
+        "shuttle bat"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Rackets are commonly treated as check-in-only sports equipment by Indian airport security because of their size and shape. Use a protective cover and confirm airline handling."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "This checker uses the conservative check-in-only treatment for badminton rackets because acceptance in the cabin varies by airport and airline. Pack it protected and verify with the operating carrier."
+        }
+      }
+    },
+    {
+      "id": "trekking-poles",
+      "name": "Trekking Poles",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "hiking poles",
+        "walking sticks",
+        "nordic poles",
+        "hiking staff"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Trekking poles and hiking staffs are not accepted in the cabin. Collapse, cap the tips and pack them in check-in. Medically necessary mobility aids are assessed separately."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Hiking and trekking poles are check-in-only under TSA guidance. Collapse and protect the tips; oversized sporting-goods fees may apply."
+        }
+      }
+    },
+    {
+      "id": "foldable-umbrella",
+      "name": "Foldable Umbrella",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "small umbrella",
+        "compact umbrella",
+        "travel umbrella",
+        "folding umbrella"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "A compact foldable umbrella without a long pointed shaft is generally allowed in either bag, subject to inspection. Large or sharply pointed umbrellas should be checked."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Compact umbrellas are generally allowed in cabin and check-in. Security may inspect the handle and tip; oversized, sword-like or sharply pointed models belong in check-in."
+        }
+      }
+    },
+    {
+      "id": "large-pointed-umbrella",
+      "name": "Large / Pointed Umbrella",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "golf umbrella",
+        "stick umbrella",
+        "sharp umbrella",
+        "long umbrella"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Large umbrellas and those with pointed metal ends are check-in-only. Cover the tip and secure the shaft to avoid damage and injury."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Use check-in for a large, rigid or sharply pointed umbrella. It must not contain a concealed blade or other prohibited item."
+        }
+      }
+    },
+    {
+      "id": "sports-balls",
+      "name": "Sports Balls",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "football",
+        "cricket ball",
+        "basketball",
+        "volleyball",
+        "inflatable ball"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Sports balls are generally allowed in either bag. Partially deflate inflatable balls if requested and pack hard balls securely. Bats, sticks and poles have separate restrictions."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Basketballs, footballs and most sports balls may travel in cabin or check-in. Air-pressure changes are not normally dangerous, but deflating slightly can reduce stress on the ball."
+        }
+      }
+    },
+    {
+      "id": "fishing-rods",
+      "name": "Fishing Rods",
+      "category": "Tools, Tape & Sports",
+      "aliases": [
+        "fishing pole",
+        "angling rod",
+        "fishing tackle",
+        "rod case"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Fishing rods are check-in-only because of length and potential use as a weapon. Remove hooks or pack them covered, and confirm oversize baggage acceptance."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Fishing rods should be checked in a hard protective case. Sharp hooks and tackle must be sheathed; some airlines impose size or sporting-equipment fees."
+        }
+      }
+    },
+    {
+      "id": "small-blunt-scissors",
+      "name": "Small Scissors (Under 6 cm, Blunt Tip)",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "nail scissors",
+        "small shears",
+        "blunt scissors",
+        "craft scissors"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Small blunt-tip scissors with blades under 6 cm may be accepted in the cabin after inspection; security can still refuse them. Longer, pointed or sharp grooming scissors belong in check-in."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "EU-style guidance generally allows blades under 6 cm; TSA uses a less-than-4-inch (about 10.16 cm) cutoff. This item uses the conservative under-6 cm blunt-tip rule; local security decides."
+        }
+      }
+    },
+    {
+      "id": "large-scissors",
+      "name": "Scissors (6 cm or Longer)",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "tailor scissors",
+        "hair cutting scissors",
+        "large shears",
+        "pointed scissors"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Scissors with blades 6 cm or longer, or with sharp pointed tips, are check-in-only. Sheath them securely before packing."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Pack scissors with blades 6 cm or longer in check-in for a conservative international rule. TSA may allow blades under 4 inches, but EU and other checkpoints often use 6 cm."
+        }
+      }
+    },
+    {
+      "id": "nail-clippers",
+      "name": "Nail Clippers",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "nail cutter",
+        "manicure clipper",
+        "toenail clipper"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Ordinary nail clippers are generally allowed in either bag. Detached blades, knives or long metal files are screened separately under sharp-object rules."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Nail clippers are permitted in cabin and checked baggage. Any attached knife or unusually sharp implement can change the screening decision."
+        }
+      }
+    },
+    {
+      "id": "safety-razor-loose-blades",
+      "name": "Safety Razor with Loose Disposable Blades",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "double edge razor",
+        "DE blades",
+        "replacement razor blades",
+        "trimmer razor",
+        "open blades"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Loose razor blades and an open-blade safety razor are not allowed in the cabin. Remove loose blades, cover them securely and place the set in check-in. Cartridge razors are treated separately."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "Safety razors without the blade may be allowed, but loose disposable blades are prohibited in the cabin and must be checked. Protect the sharp edges; cartridge razors can remain in the cabin."
+        }
+      }
+    },
+    {
+      "id": "cartridge-razor",
+      "name": "Cartridge Razor (Mach 3 Style)",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "disposable razor",
+        "Gillette",
+        "Mach3",
+        "cartridge blades",
+        "trimmer razor"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Cartridge and disposable razors with the blade enclosed in a permanent head are allowed in both bags. Use a protective cover; loose replacement blades must be checked."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Disposable and cartridge razors such as Mach 3 are allowed in cabin and check-in. This does not extend to straight razors or loose double-edge blades."
+        }
+      }
+    },
+    {
+      "id": "prescription-medicines",
+      "name": "Prescription Medicines",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "medication",
+        "tablets",
+        "insulin",
+        "liquid medicine",
+        "doctor prescription"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Essential medicines are allowed in both bags. Reasonable liquid quantities for the journey are exempt from the 100 ml limit with supporting prescription or medical proof; declare them for screening and keep original labels."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Medically necessary pills and liquids are permitted in reasonable quantities. Liquid medication is exempt from 3-1-1 after declaration and screening. Carry prescriptions and keep medicines in their labelled packaging."
+        }
+      }
+    },
+    {
+      "id": "medical-syringes-needles",
+      "name": "Medical Syringes / Needles",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "insulin syringe",
+        "injection needles",
+        "epipen",
+        "diabetic supplies"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Needles and syringes required for a documented medical condition are accepted with the corresponding medicine and prescription. Carry them capped in cabin baggage and declare them; use an approved sharps container."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "conditional",
+          "note": "Unused medical syringes are allowed when accompanied by the injectable medication and supporting medical documentation. Declare them at screening, keep safety caps on and carry a sharps container."
+        }
+      }
+    },
+    {
+      "id": "pepper-spray",
+      "name": "Pepper Spray / Self-Defence Aerosol",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "mace",
+        "defence spray",
+        "tear gas",
+        "capsicum spray",
+        "aerosol weapon"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Pepper spray, mace and tear-gas sprays are prohibited in both cabin and check-in baggage for air travel. Possession outside the airport is separately governed by local law."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "This checker applies the conservative international rule: disabling self-defence sprays are not packed in either bag. Some national checked-bag exceptions may exist, but many airlines and countries prohibit them outright."
+        }
+      }
+    },
+    {
+      "id": "tweezers-nail-file",
+      "name": "Tweezers / Nail File",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "manicure tools",
+        "emery board",
+        "metal nail file",
+        "grooming tools"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Small tweezers and ordinary nail files are generally allowed in either bag. Long pointed metal implements can be refused and should be checked."
+        },
+        "international": {
+          "cabin": "allowed",
+          "checkIn": "allowed",
+          "note": "Tweezers and standard nail files may travel in cabin or check-in. Sharp attached knives, scissors or unusually long metal files are assessed under their own rules."
+        }
+      }
+    },
+    {
+      "id": "contact-lens-solution",
+      "name": "Contact Lens Solution",
+      "category": "Personal Care & Sharp",
+      "aliases": [
+        "lens liquid",
+        "saline solution",
+        "contact solution",
+        "medical liquid"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "A cabin bottle of 100 ml or less fits the normal liquids rule. Larger medically necessary quantities may be declared with supporting proof for additional screening; non-essential larger bottles belong in check-in."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "Small bottles follow 3-1-1. TSA permits larger contact-lens solution as a medically necessary liquid after declaration and additional screening; other checkpoints may request medical proof."
+        }
+      }
+    },
+    {
+      "id": "cigarette-lighter",
+      "name": "Cigarette Lighter",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "disposable lighter",
+        "Zippo",
+        "arc lighter",
+        "lighter vape",
+        "torch lighter"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "BCAS/CISF rules prohibit cigarette lighters in cabin and checked baggage, including on your person, for flights from India. Arc, plasma, torch and fuel-filled lighters are also prohibited."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "TSA generally permits one disposable or Zippo-type lighter in the cabin or on your person, not in check-in unless it meets a special DOT-case exception. Torch, arc and plasma lighters follow stricter rules; many countries prohibit all lighters."
+        }
+      }
+    },
+    {
+      "id": "safety-matches",
+      "name": "Safety Matches",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "matchbox",
+        "matches",
+        "strike anywhere matches",
+        "fire sticks"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Matches and matchboxes are prohibited in cabin and checked baggage on flights from India. Do not carry them on your person to bypass the baggage restriction."
+        },
+        "international": {
+          "cabin": "conditional",
+          "checkIn": "banned",
+          "note": "TSA permits one book of safety matches in the cabin or on your person; all matches are forbidden in checked baggage. Strike-anywhere matches are prohibited everywhere, and international rules can be stricter."
+        }
+      }
+    },
+    {
+      "id": "fireworks-crackers",
+      "name": "Fireworks / Crackers",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "firecrackers",
+        "sparklers",
+        "pyrotechnics",
+        "sky shot",
+        "explosives"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Fireworks, sparklers, crackers and all pyrotechnic articles are forbidden in cabin and checked baggage, including novelty items and apparently small quantities."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Fireworks and other pyrotechnics are prohibited in both bags under international dangerous-goods rules. They must never be carried for personal celebration or as gifts."
+        }
+      }
+    },
+    {
+      "id": "camp-fuel-cooking-fuel",
+      "name": "Camp Fuel / Cooking Fuel",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "kerosene",
+        "white gas",
+        "camping stove fuel",
+        "solid fuel",
+        "hexamine"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Camping fuel, kerosene, white gas and solid cooking fuel are prohibited in both bags. A thoroughly purged stove may be considered separately by the airline; fuel residue can still cause refusal."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Flammable camp fuels and fuel tablets are forbidden in either bag. Empty stoves require complete cleaning and airline acceptance; a fuel odour or residue can make the stove unacceptable."
+        }
+      }
+    },
+    {
+      "id": "bleach-household-cleaners",
+      "name": "Bleach / Corrosive Household Cleaners",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "chlorine bleach",
+        "drain cleaner",
+        "caustic cleaner",
+        "corrosive liquid"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Bleach and corrosive cleaners are prohibited in cabin and checked baggage. Ordinary small non-corrosive toiletries are assessed under the separate liquids and aerosol rules."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Bleach, drain opener and other corrosive cleaning chemicals are forbidden in both bags. Travel-size non-corrosive personal toiletries are not included in this prohibition."
+        }
+      }
+    },
+    {
+      "id": "mercury-thermometer",
+      "name": "Mercury Thermometer",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "mercury barometer",
+        "mercury medical thermometer",
+        "quicksilver",
+        "clinical thermometer"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Consumer mercury thermometers are not accepted in either bag under this conservative airport-security reference. Digital thermometers are allowed; any government or medical exception requires advance airline dangerous-goods approval."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Do not pack a mercury thermometer. Narrow official exceptions can exist for certain government weather or medical shipments with protective packaging and airline approval, but ordinary passenger carriage is prohibited."
+        }
+      }
+    },
+    {
+      "id": "kirpan",
+      "name": "Kirpan",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "Sikh article of faith",
+        "ceremonial dagger",
+        "religious knife",
+        "domestic kirpan"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "conditional",
+          "checkIn": "allowed",
+          "note": "On domestic Indian flights, Sikh passengers may carry a kirpan in cabin baggage up to 9 inches (22.86 cm) total length, subject to BCAS/CISF conditions and inspection. On international flights it must be placed in check-in."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "allowed",
+          "note": "A kirpan is treated as a bladed article: cabin carriage is prohibited and it must be sheathed in checked baggage. Domestic India has a specific exemption; local law and airline rules elsewhere still apply."
+        }
+      }
+    },
+    {
+      "id": "spray-paint",
+      "name": "Aerosol Spray Paint",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "paint can",
+        "spray enamel",
+        "graffiti paint",
+        "lacquer spray"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Spray paint and flammable paint aerosols are prohibited in cabin and checked baggage. Non-flammable toiletry aerosols are different and follow toiletry quantity limits."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Paint aerosols and flammable paints are forbidden in both bags. Artist paints and solvents need a separate dangerous-goods assessment and are not covered by toiletry allowances."
+        }
+      }
+    },
+    {
+      "id": "butane-gas-cartridges",
+      "name": "Butane / Gas Cartridges",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "gas cylinder",
+        "camping gas",
+        "CO2 cartridge",
+        "propane canister"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Portable gas cylinders, butane cartridges, propane and spare gas canisters are prohibited in both bags. Narrow exceptions for certain medical or safety equipment require airline approval."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Flammable gas cartridges and cylinders are forbidden in passenger baggage. Limited non-flammable gas exceptions for specific devices require advance approval and protective fittings."
+        }
+      }
+    },
+    {
+      "id": "petrol-gasoline",
+      "name": "Petrol / Gasoline / Diesel",
+      "category": "Flammables & Restricted",
+      "aliases": [
+        "fuel bottle",
+        "petrol can",
+        "gas can",
+        "diesel fuel",
+        "inflammable fuel"
+      ],
+      "rules": {
+        "india": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Petrol, gasoline, diesel and containers holding usable fuel are prohibited in both cabin and checked baggage, including small souvenir or camping quantities."
+        },
+        "international": {
+          "cabin": "banned",
+          "checkIn": "banned",
+          "note": "Gasoline, petrol, diesel and other flammable vehicle fuels are forbidden in passenger baggage. Fuel-powered equipment also needs complete fuel removal and specific airline approval."
+        }
+      }
+    }
+  ]
+}
